@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bio Link</title>
+  <meta name="description" content="Acesse meus links principais e conteúdos exclusivos." />
+
+  <!-- Open Graph / Compartilhamento -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bio Link" />
+  <meta property="og:description" content="Acesse meus links principais e conteúdos exclusivos." />
+
+  <!-- Google Fonts: Playfair Display (serif editorial) + Montserrat (sans limpa) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <main class="bio-card" aria-label="Página de links">
+      <!-- Banner de capa com recorte curvo na base -->
+      <header class="cover-section">
+        <div class="cover-image-wrap">
+          <img id="cover-image" class="cover-image" src="" alt="Foto de capa" />
+        </div>
+
+        <!-- Curva suave que faz a transição da foto para o fundo -->
+        <svg
+          class="cover-curve"
+          viewBox="0 0 1440 120"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <path
+            d="M0,120 C420,10 1020,10 1440,120 L1440,120 L0,120 Z"
+            fill="var(--bg-color)"
+          ></path>
+        </svg>
+
+        <!-- Avatar circular centralizado -->
+        <div class="avatar-wrapper">
+          <img id="avatar-image" class="avatar-image" src="" alt="Foto de perfil" />
+        </div>
+      </header>
+
+      <!-- Informações do perfil -->
+      <section class="profile-info">
+        <h1 id="profile-name" class="profile-name"></h1>
+        <p id="profile-bio" class="profile-bio"></p>
+      </section>
+
+      <!-- Lista de botões de link -->
+      <section id="links-container" class="links-container" aria-label="Links principais"></section>
+
+      <!-- Rodapé com redes sociais -->
+      <footer id="bio-footer" class="bio-footer">
+        <nav id="social-row" class="social-row" aria-label="Redes sociais"></nav>
+      </footer>
+    </main>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
