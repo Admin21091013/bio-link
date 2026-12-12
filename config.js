@@ -38,28 +38,15 @@ const BIO_CONFIG = {
       icone: "instagram",
       url: "https://instagram.com/aylaaribeiiro",
     },
-    {
-      nome: "FatalFans",
-      icone: "fatalfans",
-      url: "https://fatalfans.com/aylaribeiro",
-    },
   ],
 
   // Botões principais em formato pílula
   links: [
     {
       titulo: "CONTEÚDO EXCLUSIVO 🌶️",
-      url: "https://t.me/aylaribeirobot",
-      // Você pode usar uma URL/caminho de imagem ("assets/thumb1.jpg")
-      // OU usar um ícone pronto: "telegram", "instagram", "fatalfans", "whatsapp", "tiktok", "flame", "star"
-      icone: "telegram",
-      corFundoIcone: "#29a9eb",
+      url: "https://scallehot.vercel.app/aylaribeiro",
+      imagem: "assets/modelo-praia.png",
       pulsar: true,
-    },
-    {
-      titulo: "FatalFans 🔥",
-      url: "https://fatalfans.com/aylaribeiro",
-      imagem: "assets/perfil.jpg",
     },
     // Para adicionar mais botões, basta copiar um bloco { ... } acima e colar aqui!
   ],
