@@ -33,6 +33,11 @@ const BIO_CONFIG = {
       icone: "telegram",
       url: "https://t.me/aylaribeirobot",
     },
+    {
+      nome: "Instagram",
+      icone: "instagram",
+      url: "https://instagram.com/aylaaribeiiro",
+    },
   ],
 
   // Botões principais em formato pílula
