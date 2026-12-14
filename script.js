@@ -67,8 +67,10 @@ function renderPage() {
   // Foto de capa
   const coverImg = document.getElementById("cover-image");
   coverImg.src = BIO_CONFIG.fotoCapa || PLACEHOLDER_COVER;
+  coverImg.parentElement.style.setProperty("--cover-image", `url(${JSON.stringify(coverImg.src)})`);
   coverImg.onerror = () => {
     coverImg.src = PLACEHOLDER_COVER;
+    coverImg.parentElement.style.setProperty("--cover-image", `url(${JSON.stringify(coverImg.src)})`);
   };
 
   const avatarImg = document.getElementById("avatar-image");
