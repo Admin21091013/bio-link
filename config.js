@@ -15,7 +15,7 @@ const BIO_CONFIG = {
   fotoPerfil: "assets/perfil.jpg",
 
   // Caminho ou URL da foto de capa (horizontal/paisagem fica melhor no topo)
-  fotoCapa: "assets/capa.avif",
+  fotoCapa: "assets/capa-selfie.png",
 
   // Cores do tema (fiel ao print enviado, mas você pode trocar se quiser)
   tema: {
