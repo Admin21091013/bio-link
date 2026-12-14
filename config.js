@@ -38,10 +38,16 @@ const BIO_CONFIG = {
   // Botões principais em formato pílula
   links: [
     {
-      titulo: "CONTEÚDO EXCLUSIVO 🌶️",
+      titulo: "VIP TELEGRAM",
+      url: "https://t.me/aylaribeirobot",
+      icone: "telegram",
+      corFundoIcone: "#29a9eb",
+      pulsar: true,
+    },
+    {
+      titulo: "CONTEÚDO EXCLUSIVO 🍒",
       url: "https://scallehot.vercel.app/aylaribeiro",
       imagem: "assets/modelo-praia.png",
-      pulsar: true,
     },
     // Para adicionar mais botões, basta copiar um bloco { ... } acima e colar aqui!
   ],
