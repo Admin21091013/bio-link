@@ -43,18 +43,18 @@ const BIO_CONFIG = {
   // Botões principais em formato pílula
   links: [
     {
+      titulo: "MINHA PLATAFORMA VIP 🍒",
+      descricao: "Feed, vídeos, packs e chat privado",
+      url: "https://scallehot.vercel.app/aylaribeiro",
+      imagem: "assets/modelo-praia.png",
+      pulsar: true,
+    },
+    {
       titulo: "VIP TELEGRAM",
       descricao: "Meu grupo exclusivo",
       url: "https://t.me/aylaribeirobot",
       icone: "telegram",
       corFundoIcone: "#29a9eb",
-      pulsar: true,
-    },
-    {
-      titulo: "MINHA PLATAFORMA VIP 🍒",
-      descricao: "Feed, vídeos, packs e chat privado",
-      url: "https://scallehot.vercel.app/aylaribeiro",
-      imagem: "assets/modelo-praia.png",
     },
     // Para adicionar mais botões, basta copiar um bloco { ... } acima e colar aqui!
   ],
