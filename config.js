@@ -48,13 +48,13 @@ const BIO_CONFIG = {
       url: "https://t.me/aylaribeirobot?start=biolink_telegram_vip&utm_source=telegram&utm_medium=biolink&utm_campaign=aylaribeiro&utm_content=vip_telegram",
       icone: "telegram",
       corFundoIcone: "#29a9eb",
+      pulsar: true,
     },
     {
       titulo: "MINHA PLATAFORMA VIP 🍒",
       descricao: "Feed, vídeos, packs e chat privado",
       url: "https://scallehot.vercel.app/aylaribeiro?utm_source=scallehot&utm_medium=biolink&utm_campaign=aylaribeiro&utm_content=plataforma_vip",
       imagem: "assets/modelo-praia.png",
-      pulsar: true,
     },
     // Para adicionar mais botões, basta copiar um bloco { ... } acima e colar aqui!
   ],
