@@ -50,12 +50,6 @@ const BIO_CONFIG = {
       corFundoIcone: "#29a9eb",
       pulsar: true,
     },
-    {
-      titulo: "MINHA PLATAFORMA VIP 🍒",
-      descricao: "Feed, vídeos, packs e chat privado",
-      url: "https://scallehot.vercel.app/aylaribeiro?utm_source=scallehot&utm_medium=biolink&utm_campaign=aylaribeiro&utm_content=plataforma_vip",
-      imagem: "assets/modelo-praia.png",
-    },
     // Para adicionar mais botões, basta copiar um bloco { ... } acima e colar aqui!
   ],
 
