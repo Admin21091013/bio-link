@@ -8,7 +8,7 @@ const BIO_CONFIG = {
   nome: "Ayla Ribeiro",
 
   // Frase curta da bio (fica em letras maiúsculas, igual ao modelo)
-  bio: "Daqui pra frente você vai se surpreender\ncom as coisas que eu faço 🔥",
+  bio: "19 anos • 1,55m ✨\nMeu cantinho privado",
 
   // Caminho ou URL da sua foto de perfil (quadrada ou retrato)
   // Dica: coloque suas imagens na pasta "assets/" e use "assets/perfil.jpg"
